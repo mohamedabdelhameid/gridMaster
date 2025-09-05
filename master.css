@@ -1,0 +1,333 @@
+body{
+  padding: 0;margin: 0;
+}
+.container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  grid-template-areas: 
+  "IP6S IP6S learnMore learnMore"
+  "keyboard IMAC IMAC meet"
+  "games choice choice meet"
+  "twitter better TV TV"
+  ;
+  width: 100%;
+}
+img{
+  width: 250px;
+}
+/* div-1 */
+.div-1{
+  grid-area: learnMore;
+  background-color: #eeeeee9f;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 350px;
+}
+.div-1 .moreP{
+  color: #ccc;
+  font-weight: 900;
+}
+.div-1 .contentMore{
+  font-size: 22px;
+}
+.div-1 a{
+  color: rgb(48, 248, 181);
+  font-weight: 600;
+}
+/* div-2 */
+.div-2{
+  grid-area: IP6S;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 50px 4% 0;
+}
+.div-2 .content .nameIP{
+  color: #ccc;
+  font-weight: 900;
+}
+.div-2 .content .contentP{
+  font-weight: 900;
+  font-size: 22px;
+  width: 250px;
+}
+.div-2 .content .footerP{
+  color: #ccc;
+  font-weight: 400;
+}
+.div-2 .img img{
+  width: 250px;
+}
+
+/* div-3 */
+.div-3{
+  grid-area: keyboard;
+  background-color: rgb(255, 98, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.div-3 p{
+  text-align: center;
+  color: #f6f6f6;
+  font-size: 22px;
+  width: 30%;
+}
+.div-3 a{
+  text-decoration: none;
+  color: orange;
+  font-weight: 900;
+}
+/* div-4 */
+.div-4{
+  grid-area: IMAC;
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  padding: 0 5%;
+}
+.div-4 .div1{
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+  justify-content: space-between;
+}
+.div-4 .div1 div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 200px;
+  padding-top:25%;
+}
+.div-4 .div1 div .title{
+  color: #9a9a9a;
+  font-weight: 900;
+}
+.div-4 .div1 div .imacCap{
+  font-size: 22px;
+}
+.div-4 .div1 img{
+  width: 300px;
+  left: -100px;
+  position: relative;
+}
+.div-4 .div2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.div-4 .div2 p{
+  color: #9a9a9a;
+  padding: 0 5% 0 0;
+}
+.div-4 .div2 a{
+  text-decoration: none;
+  color: rgb(48, 248, 181);
+  font-weight: 800;
+}
+/* div-5 */
+.div-5{
+  grid-area: meet;
+  background-color: #8f76bc;
+  padding: 5%;
+  text-align: center;
+  color: #f6f6f6;
+}
+.div-5 .meet-floppy{
+  padding: 20px;
+  border: none;
+  border-radius: 50%;
+  background-color: #9f6ff990;
+  text-align: center;
+  justify-content: center;
+}
+.div-5 .meet-floppy .WithImg{
+  border-style: none;
+  border-radius: 20px;
+  background-color: #d5beff;
+  width: fit-content;
+  padding: 5px 10px;
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.div-5 .meet-floppy p img{
+  width: 15px;
+}
+.div-5 .meet-floppy .withoutImg{
+  font-weight: 900;
+}
+.div-5 .imgSave{
+  width: 80%;
+}
+.div-5 .iCloud{
+  font-size: 35px;
+}
+.div-5 .iCloudCap{
+  font-weight: 300;
+  width: 64%;
+  margin: auto;
+  margin-bottom: 25px;
+}
+.div-5 button{
+  padding: 25px;
+  font-size: 30px;
+  border: none;
+  border-radius: 50px;
+  background-color: orange;
+  color: #f6f6f6;
+  cursor: pointer;
+}
+/* div-6 */
+.div-6{
+  grid-area: games;
+  background-color: unset;
+  padding: 5% 0;
+}
+.div-6 p{
+  color: unset;
+  width: unset;
+  font-size: 25px;
+  font-weight: 900;
+}
+.div-6 a{
+  color: rgb(0, 255, 170);
+  font-weight: 900;
+}
+/* div-7 */
+.div-7{
+  grid-area: choice;
+  background-image: url("./img/5bc2f42d5a5ed97dab707e7e_UX.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position-y: bottom;
+  background-position-x: center;
+  background-color: #93b6b7;
+  overflow: hidden;
+}
+.div-7 div{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 95%;
+  align-items: center;
+}
+.div-7 span{
+  position: relative;
+  left: 20px;
+  top: 20px;
+  background-color: rgb(255, 98, 0);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 25px;
+  color: #f6f6f6;
+  font-size: 10px;
+}
+.div-7 p{
+  color: #f6f6f6;
+  font-size: 40px;
+  text-align: center;
+}
+.div-7 img{
+  width: 100%;
+  position: relative;
+  bottom: -1%;
+  left: -100px;
+}
+/* div-8 */
+.div-8{
+  grid-area: twitter;
+  background-color: #38d5f4;
+  height: 100%;
+  align-content: center;
+}
+.div-8 .content{
+  background-color: #35cfed;
+  margin: auto;
+  border: none;
+  border-radius: 50%;
+  padding: 30px;
+  width: 70%;
+  text-align: center;
+}
+.div-8 .content p{
+  color: #f6f6f6;
+  font-size: 50px;
+  font-weight: 900;
+  margin-top: 25px;
+}
+.div-8 .content img{
+  width: 50px;
+}
+/* div-9 */
+.div-9{
+  grid-area: better;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+.div-9 span{
+  background-color: rgb(0, 255, 110);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  /* color: #f6f6f6; */
+  font-size: 10px;
+  font-weight: 800;
+  width: fit-content;
+}
+.div-9 h1{
+  width: 80%;
+  text-align: center;
+}
+/* div-10 */
+.div-10{
+  grid-area: TV;
+  background-color: #2c2c2c;
+  color: #f6f6f6;
+  display: flex;
+  gap: 30px;
+}
+.div-10 p{
+  align-content: center;
+  font-size: 40px;
+  width: 60%;
+}
+/* media query */
+@media (max-width: 1023px) {
+  .container{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  grid-template-areas: 
+  "learnMore learnMore"
+  "IP6S IP6S"
+  "keyboard games"
+  "keyboard games"
+  "IMAC IMAC"
+  "twitter meet"
+  "choice meet"
+  "better better"
+  "TV TV"
+  ;
+}
+  .div-7 img{
+    left: -50px;
+  }
+}
+@media (max-width: 644px) {
+  .div-2{
+    flex-direction: column;
+  }
+  .div-2 .img img{
+    width: 100%;
+  }
+}
